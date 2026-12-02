@@ -54,7 +54,7 @@
             "addressCountry": "GB"
           },
           "areaServed": "United Kingdom",
-          "telephone": "+447986903415",
+          "telephone": "+447946052245",
           "email": "info@business-analytica.com",
           "sameAs": [
             "https://www.linkedin.com/company/136176605",
@@ -295,7 +295,7 @@
             "name": "How can someone ask a question or request a custom extraction?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "You can reach out via WhatsApp on +44 7986 903415 or email info@business-analytica.com with your question, sector, or territory."
+              "text": "You can reach out via WhatsApp on 07946 052245 (+44 7946 052245) or email info@business-analytica.com with your question, sector, or territory."
             }
           },
           {
@@ -430,9 +430,10 @@
              class="w-7 h-7 sm:w-9 sm:h-9 shrink-0 object-contain" />
         <span class="font-bold tracking-wide sm:tracking-wider text-[11px] sm:text-sm uppercase whitespace-nowrap">Business Analytica</span>
       </a>
-      <nav aria-label="Primary Navigation" class="flex items-center gap-3 sm:gap-7 text-[11px] sm:text-xs font-semibold tracking-wide text-slate-300">
+      <nav aria-label="Primary Navigation" class="flex items-center gap-3 sm:gap-6 text-[11px] sm:text-xs font-semibold tracking-wide text-slate-300">
         <a href="./" onclick="trackEvent('nav_click', { target: 'home' })" class="hover:text-white transition whitespace-nowrap">Home</a>
         <a href="./indicators.html" onclick="trackEvent('nav_click', { target: 'signals' })" class="hidden sm:inline text-[#D4AF37] whitespace-nowrap">Indicators Guide</a>
+        <a href="https://www.business-analytica.online" target="_blank" rel="noopener noreferrer" onclick="trackEvent('cta_click', { cta_name: 'nav_knowledgebase' })" class="hover:text-[#D4AF37] transition whitespace-nowrap">KnowledgBase</a>
         <a href="./#contact"
            onclick="trackEvent('nav_click', { target: 'contact' })"
            class="bg-[#D4AF37] text-[#0B192C] font-bold px-2.5 sm:px-4 py-1.5 sm:py-2 rounded text-[11px] sm:text-xs hover:bg-amber-400 transition whitespace-nowrap">
@@ -604,7 +605,7 @@
       </div>
 
       <p class="text-[11px] text-stone-500">
-        Email opens your mail client addressed to <span class="font-semibold text-stone-700">info@business-analytica.com</span> with subject <span class="font-semibold text-stone-700">Indicator Request &amp; New Signal Alerts</span>; WhatsApp sends directly to <span class="font-semibold text-stone-700">+44 7986 903415</span>.
+        Email opens your mail client addressed to <span class="font-semibold text-stone-700">info@business-analytica.com</span> with subject <span class="font-semibold text-stone-700">Indicator Request &amp; New Signal Alerts</span>; WhatsApp sends directly to <span class="font-semibold text-stone-700">07946 052245</span>.
       </p>
     </div>
   </section>
@@ -643,10 +644,10 @@
         </div>
 
         <div class="flex flex-col sm:items-end gap-2.5 text-sm">
-          <a href="https://wa.me/447986903415" target="_blank" rel="noopener noreferrer nofollow"
+          <a href="https://wa.me/447946052245" target="_blank" rel="noopener noreferrer nofollow"
              onclick="trackEvent('footer_lead_click', { channel: 'whatsapp' })"
              class="bg-[#D4AF37] text-[#0B192C] font-bold px-5 py-3 rounded hover:bg-amber-400 transition text-center">
-            WhatsApp: +44 7986 903415
+            WhatsApp: 07946 052245
           </a>
           <a href="mailto:info@business-analytica.com"
              onclick="trackEvent('footer_lead_click', { channel: 'email' })"
@@ -655,6 +656,7 @@
           </a>
           <div class="flex flex-wrap gap-4 sm:gap-5 text-xs text-slate-400 pt-1">
             <a href="./" onclick="trackEvent('nav_click', { target: 'footer_home' })" class="hover:text-white">Home</a>
+            <a href="https://www.business-analytica.online" target="_blank" rel="noopener noreferrer" onclick="trackEvent('cta_click', { cta_name: 'footer_knowledgebase' })" class="hover:text-white">KnowledgBase</a>
             <a href="https://www.linkedin.com/company/136176605" target="_blank" rel="noopener noreferrer nofollow" onclick="trackEvent('footer_lead_click', { channel: 'linkedin' })" class="hover:text-white">LinkedIn</a>
             <a href="https://www.facebook.com/profile.php?id=61592039171569" target="_blank" rel="noopener noreferrer nofollow" onclick="trackEvent('footer_lead_click', { channel: 'facebook' })" class="hover:text-white">Facebook</a>
             <span>&copy; 2026 Business Analytica</span>
@@ -1643,7 +1645,7 @@
       const safeNote = note ? ` (${escapeHtml(note)})` : "";
       const target = channel === "email"
         ? "your email client addressed to <strong>info@business-analytica.com</strong>"
-        : "WhatsApp to <strong>+44 7986 903415</strong>";
+        : "WhatsApp to <strong>07946 052245</strong>";
 
       box.innerHTML = `<strong>Note prepared:</strong> We have opened ${target} for <strong>${safeName}</strong> (${safeEmail})${safeNote}. Hit send in your app if you want to send it.`;
       box.classList.remove('hidden');
@@ -1666,7 +1668,7 @@
       trackEvent('indicator_request_submit', { channel: 'whatsapp', has_note: Boolean(fields.note) });
       showRequestConfirmation("whatsapp", fields.name, fields.email, fields.note);
       const text = encodeURIComponent(buildIndicatorMessage(fields.name, fields.email, fields.note));
-      window.open(`https://wa.me/447986903415?text=${text}`, "_blank", "noopener,noreferrer");
+      window.open(`https://wa.me/447946052245?text=${text}`, "_blank", "noopener,noreferrer");
     }
 
     function getOrderedIndicatorIds() {
@@ -1764,7 +1766,7 @@
                 Questions or dataset requests for this indicator?
               </p>
               <div class="flex shrink-0 gap-2">
-                <a href="https://wa.me/447986903415?text=${waText}" target="_blank" rel="noopener noreferrer nofollow"
+                <a href="https://wa.me/447946052245?text=${waText}" target="_blank" rel="noopener noreferrer nofollow"
                    onclick="trackEvent('lead_click', { channel: 'whatsapp', indicator_id: '${anchorId}', indicator_name: '${jsName}', industry: '${jsInd}', role: '${jsRole}' })"
                    class="flex-1 sm:flex-initial bg-[#0B192C] text-white font-bold px-3.5 py-2 rounded text-xs text-center hover:bg-[#162B47] transition">
                   WhatsApp
