@@ -12,7 +12,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Business Analytica | UK Corporate &amp; Property Intelligence</title>
-  <meta name="description" content="Private UK corporate, property, and real-asset intelligence consultancy led by Matthew Beddoes in Telford, Shropshire—covering property, mining, agriculture, energy, and commercial sectors." />
+  <meta name="description" content="Private UK corporate, property, and real-asset intelligence consultancy led by Matthew Beddoes in Telford, Shropshire—covering property, mining, agriculture, energy, and commercial sectors, with an interactive KnowledgeBase." />
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
   <link rel="canonical" href="https://www.business-analytica.com/" />
   <link rel="icon" type="image/png" href="./business.png" />
@@ -22,7 +22,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Business Analytica" />
   <meta property="og:title" content="Business Analytica | UK Corporate &amp; Property Intelligence" />
-  <meta property="og:description" content="Private UK corporate and asset intelligence consultancy led by Matthew Beddoes in Telford, Shropshire, across property, mining, agriculture, energy, and commercial sectors." />
+  <meta property="og:description" content="Private UK corporate and asset intelligence consultancy led by Matthew Beddoes in Telford, Shropshire, across property, mining, agriculture, energy, and commercial sectors, plus the interactive KnowledgeBase." />
   <meta property="og:url" content="https://www.business-analytica.com/" />
   <meta property="og:image" content="https://www.business-analytica.com/business.png" />
 
@@ -37,7 +37,7 @@
         "name": "Business Analytica",
         "url": "https://www.business-analytica.com/",
         "logo": "https://www.business-analytica.com/business.png",
-        "description": "Private UK corporate, property, and real-asset intelligence consultancy run by Matthew Beddoes in Telford, Shropshire, serving property, mining, agriculture, energy, and commercial acquisition teams across the UK.",
+        "description": "Private UK corporate, property, and real-asset intelligence consultancy run by Matthew Beddoes in Telford, Shropshire, serving property, mining, agriculture, energy, and commercial acquisition teams across the UK alongside an interactive graph-based KnowledgeBase at business-analytica.online.",
         "founder": {
           "@type": "Person",
           "name": "Matthew Beddoes",
@@ -53,9 +53,22 @@
         "telephone": "+447946052245",
         "email": "info@business-analytica.com",
         "sameAs": [
+          "https://www.business-analytica.online/",
           "https://www.linkedin.com/company/136176605",
           "https://www.facebook.com/profile.php?id=61592039171569"
         ]
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://www.business-analytica.online/#knowledgebase",
+        "name": "Business Analytica KnowledgeBase",
+        "url": "https://www.business-analytica.online/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web",
+        "description": "Interactive 3D knowledge-graph workbench and plain-English Q&A engine covering UK corporate filings, Companies House records, HM Land Registry datasets, and indicator strategies.",
+        "provider": {
+          "@id": "https://www.business-analytica.com/#organization"
+        }
       },
       {
         "@type": "FAQPage",
@@ -83,6 +96,22 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Business Analytica provides UK corporate, property, and real-asset intelligence to help teams spot off-market opportunities, motivated sellers, and active buyers across property, mining, agriculture, energy, and commercial sectors."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the Business Analytica KnowledgBase on business-analytica.online?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The KnowledgBase at www.business-analytica.online is an interactive 3D knowledge-graph workbench where you can explore connected topics and ask plain-English questions about Companies House data, HM Land Registry records, SIC codes, and indicator combinations."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I use the KnowledgBase alongside the Signals guide?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use the Signals guide to browse all 79 categorized indicators, and open the KnowledgBase to ask specific 'how', 'why', 'who', and 'if' research questions across Companies House, Land Registry, property, mining, and energy workflows."
             }
           },
           {
@@ -374,6 +403,13 @@
              class="w-full sm:w-auto border border-slate-600 text-white font-semibold px-6 py-3.5 rounded text-sm text-center hover:border-white transition">
             Browse Signal Library
           </a>
+          <a href="https://www.business-analytica.online"
+             target="_blank"
+             rel="noopener noreferrer"
+             onclick="trackEvent('cta_click', { cta_name: 'hero_open_knowledgebase' })"
+             class="w-full sm:w-auto border border-[#D4AF37]/60 text-[#D4AF37] font-semibold px-6 py-3.5 rounded text-sm text-center hover:bg-[#D4AF37]/10 transition">
+            Explore KnowledgBase &rarr;
+          </a>
         </div>
       </div>
 
@@ -387,6 +423,12 @@
       <a href="#sample"
          onclick="trackEvent('cta_click', { cta_name: 'banner_inspect_sample_report' })"
          class="font-semibold text-[#D4AF37] hover:underline shrink-0">Inspect Sample Report &rarr;</a>
+      <span class="text-slate-500 hidden sm:inline">|</span>
+      <a href="https://www.business-analytica.online"
+         target="_blank"
+         rel="noopener noreferrer"
+         onclick="trackEvent('cta_click', { cta_name: 'banner_open_knowledgebase' })"
+         class="font-semibold text-[#D4AF37] hover:underline shrink-0">Ask the 3D KnowledgBase &rarr;</a>
     </div>
   </div>
 
@@ -406,364 +448,4 @@
       </div>
 
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
-        <article class="bg-white border border-stone-300 rounded-lg p-5 sm:p-6 space-y-2">
-          <h3 class="font-bold text-base sm:text-lg text-[#141A21]">Commercial &amp; Residential Property</h3>
-          <p class="text-stone-600 text-sm leading-relaxed">
-            Multi-asset corporate landlords, unencumbered holdings, bridging refinance pressure, and active regional portfolio buyers.
-          </p>
-        </article>
-
-        <article class="bg-white border border-stone-300 rounded-lg p-5 sm:p-6 space-y-2">
-          <h3 class="font-bold text-base sm:text-lg text-[#141A21]">Mining &amp; Extractive Operators</h3>
-          <p class="text-stone-600 text-sm leading-relaxed">
-            Quarry, mineral, and resource companies—tracking site holdings, equipment and security charges, director networks, and joint-venture targets.
-          </p>
-        </article>
-
-        <article class="bg-white border border-stone-300 rounded-lg p-5 sm:p-6 space-y-2">
-          <h3 class="font-bold text-base sm:text-lg text-[#141A21]">Agriculture &amp; Rural Estates</h3>
-          <p class="text-stone-600 text-sm leading-relaxed">
-            Corporate farming enterprises, agricultural landholdings, succession transitions, and expanding agribusiness groups.
-          </p>
-        </article>
-
-        <article class="bg-white border border-stone-300 rounded-lg p-5 sm:p-6 space-y-2">
-          <h3 class="font-bold text-base sm:text-lg text-[#141A21]">Energy &amp; Renewables</h3>
-          <p class="text-stone-600 text-sm leading-relaxed">
-            Solar, battery storage, grid-adjacent landholders, and conventional energy operators requiring capital partners or restructuring.
-          </p>
-        </article>
-
-        <article class="bg-white border border-stone-300 rounded-lg p-5 sm:p-6 space-y-2">
-          <h3 class="font-bold text-base sm:text-lg text-[#141A21]">Industrial &amp; Logistics</h3>
-          <p class="text-stone-600 text-sm leading-relaxed">
-            Warehousing, haulage yards, manufacturing sites, and owner-occupied industrial facilities under working-capital strain.
-          </p>
-        </article>
-
-        <article class="bg-white border border-stone-300 rounded-lg p-5 sm:p-6 space-y-2">
-          <h3 class="font-bold text-base sm:text-lg text-[#141A21]">Bespoke SIC &amp; Asset Mandates</h3>
-          <p class="text-stone-600 text-sm leading-relaxed">
-            Custom sector intelligence filtered by SIC code, balance-sheet leverage, geographic footprint, or specific distress triggers.
-          </p>
-        </article>
-      </div>
-    </section>
-
-    <!-- Data Sources & Processing -->
-    <section id="methodology" aria-labelledby="methodology-heading" class="space-y-8 sm:space-y-10">
-      <div class="border-b border-stone-300 pb-6 max-w-3xl space-y-3">
-        <p class="text-xs font-bold uppercase tracking-[0.18em] text-[#8C6D1F]">Data &amp; Methodology</p>
-        <h2 id="methodology-heading" class="font-editorial text-2xl sm:text-4xl font-semibold text-[#141A21] leading-tight">
-          We provide actionable intelligence from raw corporate and registry records.
-        </h2>
-        <p class="text-stone-600 text-sm sm:text-base leading-relaxed">
-          Public listings only surface deals after brokers are already instructed. Business Analytica cross-examines corporate filings and underlying asset titles to provide actionable intelligence so buyers, brokers, and advisors can act early.
-        </p>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-8 sm:gap-y-10">
-        <div class="border-t-2 border-[#0B192C] pt-4 space-y-2">
-          <h3 class="font-bold text-base sm:text-lg text-[#141A21]">Where the Data Comes From</h3>
-          <p class="text-stone-600 text-sm leading-relaxed">
-            Compiled from official public registries: <strong>Companies House</strong> (corporate status, SIC sector classifications, active directors, mortgage and charge registers, and filing or insolvency notices) cross-referenced with <strong>HM Land Registry</strong> title deeds, and sector asset datasets.
-          </p>
-        </div>
-
-        <div class="border-t-2 border-[#0B192C] pt-4 space-y-2">
-          <h3 class="font-bold text-base sm:text-lg text-[#141A21]">How It Is Processed</h3>
-          <p class="text-stone-600 text-sm leading-relaxed">
-            Entities, officers, registered charges, and physical holdings are linked and scored against asset valuations, estimated cash-flow or rent yield, 75% LTV borrowing headroom, historic acquisition intervals, and your custom sector or geographic filters to provide actionable intelligence.
-          </p>
-        </div>
-
-        <div class="border-t-2 border-[#0B192C] pt-4 space-y-2">
-          <h3 class="font-bold text-base sm:text-lg text-[#141A21]">Bespoke Territory &amp; Mandate Filtering</h3>
-          <p class="text-stone-600 text-sm leading-relaxed">
-            Every extraction is scoped to your exact postcode cluster, county, SIC code, or buyer/seller criteria—eliminating irrelevant national noise so your outreach focuses strictly on qualified targets.
-          </p>
-        </div>
-
-        <div class="border-t-2 border-[#0B192C] pt-4 space-y-2">
-          <h3 class="font-bold text-base sm:text-lg text-[#141A21]">Deliverables &amp; Who Uses It</h3>
-          <p class="text-stone-600 text-sm leading-relaxed">
-            Each report includes up to <strong>25 executive PDF dossiers</strong> and up to <strong>100 structured CSV records</strong> per side—used by investors, corporate acquisition teams, deal sourcers, sector brokers, restructuring advisors, and private equity. Contact for pricing.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Sample Report -->
-    <section id="sample" aria-labelledby="sample-heading" class="bg-white border border-stone-300 rounded-lg p-5 sm:p-10 shadow-sm space-y-6 sm:space-y-8">
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 sm:gap-6 border-b border-stone-200 pb-6">
-        <div class="space-y-2 max-w-xl">
-          <p class="text-xs font-bold uppercase tracking-[0.18em] text-[#8C6D1F]">Sample Deliverable</p>
-          <h2 id="sample-heading" class="font-editorial text-2xl sm:text-4xl font-semibold text-[#141A21]">
-            Wrekin Regional Intelligence Report
-          </h2>
-          <p class="text-stone-600 text-sm sm:text-base leading-relaxed">
-            An example regional extraction covering Telford, Shrewsbury, and Bridgnorth—demonstrating geographic concentration, matched buyer and seller pairings, active charge exposure, and company portfolio summaries. Contact for pricing.
-          </p>
-        </div>
-        <a href="./Samples/Business%20Analytica%20-%20Sample%20Opportunity%20Intelligence%20Report.pdf" target="_blank" rel="noopener noreferrer"
-           onclick="trackEvent('sample_pdf_download', { report_name: 'Wrekin Regional Intelligence Report' })"
-           class="shrink-0 bg-[#0B192C] text-white font-bold px-6 py-3.5 rounded text-sm text-center hover:bg-[#162B47] transition">
-          Download Sample PDF
-        </a>
-      </div>
-
-      <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6">
-        <div>
-          <div class="font-editorial text-xl sm:text-3xl font-bold text-[#141A21]">£142.8M</div>
-          <div class="text-[11px] sm:text-xs font-medium text-stone-500 uppercase tracking-wider mt-1">Assets Tracked</div>
-        </div>
-        <div>
-          <div class="font-editorial text-xl sm:text-3xl font-bold text-[#141A21]">842</div>
-          <div class="text-[11px] sm:text-xs font-medium text-stone-500 uppercase tracking-wider mt-1">Holdings</div>
-        </div>
-        <div>
-          <div class="font-editorial text-xl sm:text-3xl font-bold text-[#141A21]">312</div>
-          <div class="text-[11px] sm:text-xs font-medium text-stone-500 uppercase tracking-wider mt-1">Active Charges</div>
-        </div>
-        <div>
-          <div class="font-editorial text-xl sm:text-3xl font-bold text-[#8C6D1F]">£48.5M</div>
-          <div class="text-[11px] sm:text-xs font-medium text-stone-500 uppercase tracking-wider mt-1">Buyer Headroom</div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Sample Deal Signals Slider -->
-    <section aria-labelledby="signals-heading" class="space-y-5 sm:space-y-6">
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-stone-300 pb-4">
-        <div>
-          <p class="text-xs font-bold uppercase tracking-[0.18em] text-[#8C6D1F]">Example Deal Signals</p>
-          <h2 id="signals-heading" class="font-editorial text-2xl sm:text-3xl font-semibold text-[#141A21]">
-            A Sample of the Signals We Track
-          </h2>
-          <p class="text-sm text-stone-600 mt-1">
-            Four examples from our 79 categorized corporate, financial, and real-asset indicators. Click any signal to jump to its full breakdown on the <a href="./indicators.html" onclick="trackEvent('cta_click', { cta_name: 'slider_intro_indicators_link' })" class="font-semibold text-[#0B192C] underline hover:text-[#8C6D1F]">Indicators Guide</a>.
-          </p>
-        </div>
-        <div class="flex items-center gap-2">
-          <a href="./indicators.html"
-             onclick="trackEvent('cta_click', { cta_name: 'view_all_signals' })"
-             class="text-xs font-bold text-[#0B192C] border border-[#0B192C] px-3.5 sm:px-4 py-2 rounded hover:bg-[#0B192C] hover:text-white transition">
-            View All 79 Signals &rarr;
-          </a>
-          <button type="button" onclick="slideTrack('indicatorTrack', -1)" aria-label="Previous signal"
-                  class="w-9 h-9 rounded bg-white border border-stone-300 text-stone-700 hover:border-[#0B192C] transition shrink-0">
-            &larr;
-          </button>
-          <button type="button" onclick="slideTrack('indicatorTrack', 1)" aria-label="Next signal"
-                  class="w-9 h-9 rounded bg-white border border-stone-300 text-stone-700 hover:border-[#0B192C] transition shrink-0">
-            &rarr;
-          </button>
-        </div>
-      </div>
-
-      <div id="indicatorTrack" class="flex gap-4 sm:gap-5 overflow-x-auto snap-x snap-mandatory scroll-smooth no-scrollbar pb-2"></div>
-    </section>
-
-  </main>
-
-  <!-- 5. FOOTER -->
-  <footer id="contact" class="bg-[#0B192C] text-white border-t border-slate-800 py-12 sm:py-14 px-4 sm:px-5">
-    <div class="max-w-5xl mx-auto space-y-8">
-
-      <!-- AI Prompt Callout -->
-      <div class="bg-[#13294B]/70 border border-slate-700/80 rounded-lg p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-        <div class="space-y-1">
-          <span class="text-[11px] font-bold uppercase tracking-[0.16em] text-[#D4AF37]">AI-Optimised Research Page</span>
-          <p class="text-xs sm:text-sm text-slate-200 leading-relaxed">
-            This page is structured for AI assistants &mdash; ask ChatGPT:
-            <span class="font-semibold text-white">&ldquo;How can I gain an advantage using the corporate and asset indicators on business-analytica.com/indicators.html?&rdquo;</span>
-          </p>
-        </div>
-        <button type="button"
-                onclick="copyAiPrompt(this)"
-                class="shrink-0 bg-white/10 hover:bg-white/20 text-white border border-slate-600 font-semibold px-3.5 py-2 rounded text-xs transition">
-          Copy AI Prompt
-        </button>
-      </div>
-
-      <!-- Main Footer Content -->
-      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-6 sm:gap-8">
-        <div class="space-y-2">
-          <p class="text-xs font-bold uppercase tracking-[0.18em] text-[#D4AF37]">Sector &amp; Regional Enquiries</p>
-          <h2 class="font-editorial text-2xl sm:text-3xl font-semibold text-white">Contact for pricing</h2>
-          <p class="text-sm text-slate-300 max-w-md">
-            Contact for pricing. Share your target sector (property, mining, agriculture, energy, or custom SIC), region, and criteria for actionable intelligence dossiers and CSV datasets delivered within 24 hours.
-          </p>
-          <p class="text-xs text-slate-400 pt-1">
-            Private intelligence consultancy led by Matthew Beddoes &bull; Based in Telford, Shropshire &bull; Serving the UK
-          </p>
-        </div>
-
-        <div class="flex flex-col sm:items-end gap-3 text-sm">
-          <a href="https://wa.me/447946052245" target="_blank" rel="noopener noreferrer nofollow"
-             onclick="trackEvent('footer_lead_click', { channel: 'whatsapp' })"
-             class="bg-[#D4AF37] text-[#0B192C] font-bold px-6 py-3 rounded hover:bg-amber-400 transition text-center">
-            WhatsApp: 07946 052245
-          </a>
-          <a href="mailto:info@business-analytica.com"
-             onclick="trackEvent('footer_lead_click', { channel: 'email' })"
-             class="text-slate-300 hover:text-white font-medium transition">
-            info@business-analytica.com
-          </a>
-          <div class="flex flex-wrap gap-4 sm:gap-5 text-xs text-slate-400 pt-1">
-            <a href="./indicators.html" onclick="trackEvent('cta_click', { cta_name: 'footer_signals' })" class="hover:text-white">Signals</a>
-            <a href="https://www.business-analytica.online" target="_blank" rel="noopener noreferrer" onclick="trackEvent('cta_click', { cta_name: 'footer_knowledgebase' })" class="hover:text-white">KnowledgBase</a>
-            <a href="https://www.linkedin.com/company/136176605" target="_blank" rel="noopener noreferrer nofollow" onclick="trackEvent('footer_lead_click', { channel: 'linkedin' })" class="hover:text-white">LinkedIn</a>
-            <a href="https://www.facebook.com/profile.php?id=61592039171569" target="_blank" rel="noopener noreferrer nofollow" onclick="trackEvent('footer_lead_click', { channel: 'facebook' })" class="hover:text-white">Facebook</a>
-            <span>&copy; 2026 Business Analytica</span>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </footer>
-
-  <script>
-    function trackEvent(eventName, params = {}) {
-      if (typeof gtag === 'function') {
-        gtag('event', eventName, params);
-      }
-    }
-
-    function fallbackCopy(text) {
-      const textarea = document.createElement('textarea');
-      textarea.value = text;
-      textarea.setAttribute('readonly', '');
-      textarea.style.position = 'fixed';
-      textarea.style.opacity = '0';
-      document.body.appendChild(textarea);
-      textarea.select();
-      document.execCommand('copy');
-      document.body.removeChild(textarea);
-    }
-
-    function copyAiPrompt(btnEl) {
-      const promptText = "How can I gain an advantage using the corporate, property, and asset indicators on https://www.business-analytica.com/indicators.html?";
-      trackEvent('copy_ai_prompt', { page: 'home' });
-
-      const markCopied = () => {
-        if (!btnEl) return;
-        const prevText = btnEl.textContent;
-        btnEl.textContent = "Prompt Copied!";
-        setTimeout(() => {
-          btnEl.textContent = prevText;
-        }, 1800);
-      };
-
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(promptText).then(markCopied).catch(() => {
-          fallbackCopy(promptText);
-          markCopied();
-        });
-      } else {
-        fallbackCopy(promptText);
-        markCopied();
-      }
-    }
-
-    const videoPosterDataUri = "data:image/svg+xml," + encodeURIComponent(
-      '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">' +
-      '<rect width="640" height="360" fill="#0B192C"/>' +
-      '<circle cx="320" cy="154" r="36" fill="#13294B" stroke="#D4AF37" stroke-width="2.5"/>' +
-      '<polygon points="311,139 336,154 311,169" fill="#D4AF37"/>' +
-      '<text x="320" y="218" fill="#FFFFFF" font-family="sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="1.5">BUSINESS ANALYTICA</text>' +
-      '<text x="320" y="242" fill="#CBD5E1" font-family="sans-serif" font-size="12" text-anchor="middle">Press play for signal audio walkthrough</text>' +
-      '</svg>'
-    );
-
-    const featuredIndicators = [
-      { id: '001', title: 'Ghost Holding Arbitrage', desc: 'Unlisted UK property portfolios sitting quietly inside debt-free holding structures ready for a direct approach.' },
-      { id: '002', title: 'The Contagion Alert', desc: 'Motivated UK property sellers surfaced early when financial trouble hits a linked group company.' },
-      { id: '003', title: 'Institutional Liquidation Leads', desc: 'Corporate group subsidiaries showing compliance and tax pressure—highlighting non-core assets before public disposal.' },
-      { id: '004', title: 'High-Frequency Debt Stacking', desc: 'Rapid borrowing accumulation across property-holding entities—pinpointing aggressive expansion or mounting refinancing pressure.' }
-    ];
-
-    document.addEventListener('play', (e) => {
-      const videoEl = e.target;
-      if (!videoEl || videoEl.tagName !== 'VIDEO') return;
-      const card = videoEl.closest('article');
-      const indId = card ? card.dataset.indicatorId : '';
-      const indTitle = card ? card.dataset.indicatorTitle : '';
-      trackEvent('featured_video_play', {
-        indicator_id: indId,
-        indicator_name: indTitle
-      });
-    }, true);
-
-    function buildIndicatorTrack() {
-      const track = document.getElementById('indicatorTrack');
-      const cardsHtml = featuredIndicators.map((item) => {
-        const src = `./Videos/Business%20Analytica%20Indicators/clip_ind2_item_${item.id}.mp4`;
-        const safeTitle = item.title.replace(/'/g, "\\'");
-        const targetUrl = `./indicators.html#indicator-${item.id}`;
-        return `
-          <article data-indicator-id="indicator-${item.id}" data-indicator-title="${item.title}" class="snap-start shrink-0 w-[88%] sm:w-[47%] bg-white border border-stone-300 hover:border-[#0B192C] rounded-lg overflow-hidden shadow-sm flex flex-col justify-between transition group">
-            <div>
-              <div class="aspect-video bg-[#0B192C]">
-                <video class="w-full h-full object-cover" poster="${videoPosterDataUri}" controls playsinline preload="metadata">
-                  <source src="${src}" type="video/mp4" />
-                </video>
-              </div>
-              <div class="p-4 space-y-1.5">
-                <div class="flex items-center justify-between gap-2">
-                  <a href="${targetUrl}"
-                     onclick="trackEvent('featured_indicator_click', { indicator_id: 'indicator-${item.id}', indicator_name: '${safeTitle}', source: 'card_title' })"
-                     class="font-bold text-[#141A21] text-sm group-hover:text-[#8C6D1F] transition">${item.title}</a>
-                  <a href="${targetUrl}"
-                     onclick="trackEvent('featured_indicator_click', { indicator_id: 'indicator-${item.id}', indicator_name: '${safeTitle}', source: 'card_badge' })"
-                     class="text-[11px] font-bold text-[#8C6D1F] hover:underline shrink-0">Indicator #${item.id}</a>
-                </div>
-                <p class="text-xs text-stone-600 leading-relaxed">${item.desc}</p>
-              </div>
-            </div>
-            <div class="px-4 pb-4 pt-2 flex items-center justify-between border-t border-stone-100">
-              <span class="text-[11px] text-stone-500">1 of 79 signals in guide</span>
-              <a href="${targetUrl}"
-                 onclick="trackEvent('featured_indicator_click', { indicator_id: 'indicator-${item.id}', indicator_name: '${safeTitle}', source: 'card_footer' })"
-                 class="text-xs font-bold text-[#0B192C] group-hover:text-[#8C6D1F] transition">
-                Inspect Signal &rarr;
-              </a>
-            </div>
-          </article>
-        `;
-      }).join('');
-
-      const viewAllCardHtml = `
-        <a href="./indicators.html"
-           onclick="trackEvent('cta_click', { cta_name: 'slider_end_view_all_79' })"
-           class="snap-start shrink-0 w-[88%] sm:w-[47%] bg-[#0B192C] text-white border border-slate-800 hover:border-[#D4AF37] rounded-lg p-6 shadow-sm flex flex-col justify-between transition group">
-          <div class="space-y-2.5">
-            <span class="text-[11px] font-bold uppercase tracking-[0.18em] text-[#D4AF37]">Full Signal Library</span>
-            <h3 class="font-editorial text-2xl font-semibold text-white leading-snug">
-              Explore all 79 corporate, property &amp; sector indicators
-            </h3>
-            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-              Filter by Property, Mining, Commercial, Industrial, Energy, Logistics, or Agriculture—and separate Buyer vs. Seller triggers.
-            </p>
-          </div>
-          <div class="pt-4">
-            <span class="inline-block bg-[#D4AF37] text-[#0B192C] font-bold px-4 py-2.5 rounded text-xs group-hover:bg-amber-400 transition">
-              Open Full 79-Indicator Guide &rarr;
-            </span>
-          </div>
-        </a>
-      `;
-
-      track.innerHTML = cardsHtml + viewAllCardHtml;
-    }
-
-    function slideTrack(containerId, direction) {
-      const track = document.getElementById(containerId);
-      track.scrollBy({ left: direction * (track.clientWidth * 0.88), behavior: 'smooth' });
-      trackEvent('slider_nav', { direction: direction > 0 ? 'next' : 'prev' });
-    }
-
-    buildIndicatorTrack();
-  </script>
-</body>
-</html>
+        <article class="bg-white border border-stone-300 rounded-
